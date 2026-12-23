@@ -1,0 +1,10 @@
+LIBRARY "xinput1_4"
+EXPORTS
+    XInputGetState=ModGetState @2
+    XInputSetState=ModSetState @3
+    XInputGetCapabilities=ModGetCapabilities @4
+    XInputEnable=ModEnable @5
+    XInputGetBatteryInformation=ModGetBatteryInformation @7
+    XInputGetKeystroke=ModGetKeystroke @8
+    XInputGetAudioDeviceIds=ModGetAudioDeviceIds @10
+    XInputGetStateEx=ModGetStateEx @100
